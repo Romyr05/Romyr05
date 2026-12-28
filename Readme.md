@@ -6,7 +6,7 @@ Computer Science student at UP Visayas building AI systems and full-stack applic
 
 Ai/ML Engineering • Software Engineering • Cybersecurity
 
-
+Core Member of [Popcorn Prophet](https://github.com/popcorn-prophets) (6× hackathon winners)
 
 <p align="center">
 <a href="https://romyr05.github.io/" target="_blank">Portfolio</a> •
