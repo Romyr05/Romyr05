@@ -8,6 +8,8 @@ Ai/ML Engineering • Software Engineering • Cybersecurity
 
 Core Member of [Popcorn Prophet](https://github.com/popcorn-prophets) (6× hackathon winners)
 
+Core contributor [Uniglyphs](https://github.com/andrianllmm/uniglyphs)
+
 <p align="center">
 <a href="https://romyr05.github.io/" target="_blank">Portfolio</a> •
 <a href="mailto:romyrlopez123@gmail.com">Email</a>
